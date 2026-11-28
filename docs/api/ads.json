@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T15:11:28.181844+00:00",
-  "total": 1749,
+  "generated_at": "2026-11-28T23:29:25.490756+00:00",
+  "total": 1751,
   "categories_summary": {
-    "文明礼貌": 517,
+    "文明礼貌": 518,
     "综合": 399,
     "爱国": 229,
     "友善": 206,
     "诚信": 186,
     "环保": 176,
-    "节约": 151,
+    "节约": 152,
     "孝道": 140,
     "交通安全": 94,
     "助人为乐": 61,
@@ -24933,6 +24933,34 @@
       "source": "bilibili",
       "uploader": "新能源大事记",
       "view_count": 1039
+    },
+    {
+      "id": "BV19Kei6CEYi",
+      "title": "“文明的起点从愈合的腿骨开始”",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 16.253,
+      "url": "http://www.bilibili.com/video/av117301412107928",
+      "play_url": "http://www.bilibili.com/video/av117301412107928",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "Ss银和系_Harness",
+      "view_count": 336435
+    },
+    {
+      "id": "BV1y4idYbEWe",
+      "title": "【罕见资料】公益广告节约创造价值之高科技篇",
+      "categories": [
+        "节约"
+      ],
+      "duration": 39.986,
+      "url": "http://www.bilibili.com/video/av113598814755384",
+      "play_url": "http://www.bilibili.com/video/av113598814755384",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "人不堪其忧de徐亚军",
+      "view_count": 2423
     }
   ]
 }
