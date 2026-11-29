@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T15:11:20.415394+00:00",
-  "total": 1753,
+  "generated_at": "2026-11-29T23:48:15.715102+00:00",
+  "total": 1755,
   "categories_summary": {
-    "文明礼貌": 519,
+    "文明礼貌": 520,
     "综合": 399,
     "爱国": 229,
     "友善": 206,
@@ -12,7 +12,7 @@
     "节约": 152,
     "孝道": 140,
     "交通安全": 95,
-    "助人为乐": 61,
+    "助人为乐": 62,
     "禁烟": 18,
     "待分类": 3
   },
@@ -24989,6 +24989,34 @@
       "source": "bilibili",
       "uploader": "AXTV",
       "view_count": 14794
+    },
+    {
+      "id": "BV1Bd4y1371H",
+      "title": "（电视公益广告）郭文标",
+      "categories": [
+        "助人为乐"
+      ],
+      "duration": 59.93,
+      "url": "http://www.bilibili.com/video/av345462882",
+      "play_url": "http://www.bilibili.com/video/av345462882",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "AXTV",
+      "view_count": 2193
+    },
+    {
+      "id": "BV1GS1yz2EbP",
+      "title": "【鞍山台公益广告】以凡人微光，点亮城市文明",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 60.933,
+      "url": "http://www.bilibili.com/video/av117699585771823",
+      "play_url": "http://www.bilibili.com/video/av117699585771823",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "阳光男孩是东北人",
+      "view_count": 29
     }
   ]
 }
