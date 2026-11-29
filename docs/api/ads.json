@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T23:29:25.490756+00:00",
-  "total": 1751,
+  "generated_at": "2026-11-29T05:49:46.258240+00:00",
+  "total": 1753,
   "categories_summary": {
-    "文明礼貌": 518,
+    "文明礼貌": 519,
     "综合": 399,
     "爱国": 229,
     "友善": 206,
@@ -11,7 +11,7 @@
     "环保": 176,
     "节约": 152,
     "孝道": 140,
-    "交通安全": 94,
+    "交通安全": 95,
     "助人为乐": 61,
     "禁烟": 18,
     "待分类": 3
@@ -24961,6 +24961,34 @@
       "source": "bilibili",
       "uploader": "人不堪其忧de徐亚军",
       "view_count": 2423
+    },
+    {
+      "id": "BV13JhvzLErL",
+      "title": "一等奖交通安全教育主题情景剧《骑上我心爱的小摩托》校园文化艺术节优秀舞台剧儿童剧少儿情景剧话剧获奖作品",
+      "categories": [
+        "交通安全"
+      ],
+      "duration": 277.338,
+      "url": "http://www.bilibili.com/video/av115116548823336",
+      "play_url": "http://www.bilibili.com/video/av115116548823336",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "云海老师的小课堂",
+      "view_count": 2515
+    },
+    {
+      "id": "BV1qN4y1F7iZ",
+      "title": "（电视公益广告）自尊自爱 文明出行",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 44.744,
+      "url": "http://www.bilibili.com/video/av899770685",
+      "play_url": "http://www.bilibili.com/video/av899770685",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "AXTV",
+      "view_count": 14794
     }
   ]
 }
