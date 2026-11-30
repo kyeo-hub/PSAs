@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T23:48:15.715102+00:00",
-  "total": 1755,
+  "generated_at": "2026-11-30T06:23:00.114295+00:00",
+  "total": 1758,
   "categories_summary": {
-    "文明礼貌": 520,
+    "文明礼貌": 521,
     "综合": 399,
-    "爱国": 229,
-    "友善": 206,
-    "诚信": 186,
-    "环保": 176,
+    "爱国": 230,
+    "友善": 207,
+    "诚信": 187,
+    "环保": 177,
     "节约": 152,
     "孝道": 140,
     "交通安全": 95,
@@ -25017,6 +25017,50 @@
       "source": "bilibili",
       "uploader": "阳光男孩是东北人",
       "view_count": 29
+    },
+    {
+      "id": "BV1EW1VzPEtk",
+      "title": "【文明世界第一观察员】最新视频已上线，快来围观！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 168.205,
+      "url": "http://www.bilibili.com/video/av117698025560100",
+      "play_url": "http://www.bilibili.com/video/av117698025560100",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "文明世界第一观察员",
+      "view_count": 135
+    },
+    {
+      "id": "BV1jk1yzpEvs",
+      "title": "【法库融媒公益广告】候鸟有归处，生态共安宁",
+      "categories": [
+        "环保"
+      ],
+      "duration": 59.946,
+      "url": "http://www.bilibili.com/video/av117699669854775",
+      "play_url": "http://www.bilibili.com/video/av117699669854775",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "阳光男孩是东北人",
+      "view_count": 36
+    },
+    {
+      "id": "BV1GW4y117qe",
+      "title": "诚立身  央视广告 社会主义核心价值观",
+      "categories": [
+        "友善",
+        "诚信",
+        "爱国"
+      ],
+      "duration": 15.039,
+      "url": "http://www.bilibili.com/video/av941578354",
+      "play_url": "http://www.bilibili.com/video/av941578354",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "ajzhheianh",
+      "view_count": 2082
     }
   ]
 }
