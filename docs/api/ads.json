@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T01:11:59.450649+00:00",
-  "total": 1758,
+  "generated_at": "2026-12-02T01:20:51.317290+00:00",
+  "total": 1760,
   "categories_summary": {
-    "文明礼貌": 521,
+    "文明礼貌": 522,
     "综合": 399,
     "爱国": 230,
-    "友善": 207,
+    "友善": 208,
     "诚信": 187,
     "环保": 177,
     "节约": 152,
@@ -25061,6 +25061,34 @@
       "source": "bilibili",
       "uploader": "ajzhheianh",
       "view_count": 2082
+    },
+    {
+      "id": "BV1Kp1YziEiW",
+      "title": "欢迎来到全国文明城市邵阳",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 12.0,
+      "url": "http://www.bilibili.com/video/av117709249518958",
+      "play_url": "http://www.bilibili.com/video/av117709249518958",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "二次元没女朋友",
+      "view_count": 795
+    },
+    {
+      "id": "BV1VV1vznEcp",
+      "title": "央视广而告之公益广告：珍惜宝贵资源 创造和谐社会",
+      "categories": [
+        "友善"
+      ],
+      "duration": 29.551,
+      "url": "http://www.bilibili.com/video/av117710457479055",
+      "play_url": "http://www.bilibili.com/video/av117710457479055",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "阿泽放送-柠檬仔之友",
+      "view_count": 39
     }
   ]
 }
