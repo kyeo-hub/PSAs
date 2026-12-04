@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T06:21:28.572298+00:00",
-  "total": 1760,
+  "generated_at": "2026-12-04T07:37:09.539095+00:00",
+  "total": 1763,
   "categories_summary": {
-    "文明礼貌": 522,
+    "文明礼貌": 523,
     "综合": 399,
     "爱国": 230,
-    "友善": 208,
+    "友善": 209,
     "诚信": 187,
     "环保": 177,
-    "节约": 152,
+    "节约": 153,
     "孝道": 140,
     "交通安全": 95,
     "助人为乐": 62,
@@ -25089,6 +25089,48 @@
       "source": "bilibili",
       "uploader": "阿泽放送-柠檬仔之友",
       "view_count": 39
+    },
+    {
+      "id": "BV1hVdoYdEXJ",
+      "title": "公益广告-关爱儿童 守望未来",
+      "categories": [
+        "友善"
+      ],
+      "duration": 10.268,
+      "url": "http://www.bilibili.com/video/av114341525327906",
+      "play_url": "http://www.bilibili.com/video/av114341525327906",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "奈亚传媒工作室",
+      "view_count": 2286
+    },
+    {
+      "id": "BV1Ue4y1S75s",
+      "title": "勤俭节约从我做起勤俭节约主题班会PPT",
+      "categories": [
+        "节约"
+      ],
+      "duration": 205.499,
+      "url": "http://www.bilibili.com/video/av559139339",
+      "play_url": "http://www.bilibili.com/video/av559139339",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "LFPPT网",
+      "view_count": 5291
+    },
+    {
+      "id": "BV1T4411J73K",
+      "title": "亚洲文明对话大会主题音乐短片《声声慢·致文明》",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 253.65,
+      "url": "http://www.bilibili.com/video/av52547779",
+      "play_url": "http://www.bilibili.com/video/av52547779",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "解读中国",
+      "view_count": 15919
     }
   ]
 }
