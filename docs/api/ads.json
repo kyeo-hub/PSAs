@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T07:37:09.539095+00:00",
-  "total": 1763,
+  "generated_at": "2026-12-04T20:24:51.478459+00:00",
+  "total": 1765,
   "categories_summary": {
-    "文明礼貌": 523,
+    "文明礼貌": 524,
     "综合": 399,
     "爱国": 230,
     "友善": 209,
     "诚信": 187,
     "环保": 177,
-    "节约": 153,
+    "节约": 154,
     "孝道": 140,
-    "交通安全": 95,
+    "交通安全": 96,
     "助人为乐": 62,
     "禁烟": 18,
     "待分类": 3
@@ -25131,6 +25131,35 @@
       "source": "bilibili",
       "uploader": "解读中国",
       "view_count": 15919
+    },
+    {
+      "id": "BV17h16zVEfw",
+      "title": "孙红雷文明交通安全出行公益广告 2010年",
+      "categories": [
+        "交通安全",
+        "文明礼貌"
+      ],
+      "duration": 29.571,
+      "url": "http://www.bilibili.com/video/av117713426975555",
+      "play_url": "http://www.bilibili.com/video/av117713426975555",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "90后王振鑫",
+      "view_count": 504
+    },
+    {
+      "id": "BV1UV411175c",
+      "title": "节约粮食如何才能不跑偏？",
+      "categories": [
+        "节约"
+      ],
+      "duration": 198.947,
+      "url": "http://www.bilibili.com/video/av414778018",
+      "play_url": "http://www.bilibili.com/video/av414778018",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "飞碟说",
+      "view_count": 54459
     }
   ]
 }
