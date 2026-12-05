@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T20:24:51.478459+00:00",
-  "total": 1765,
+  "generated_at": "2026-12-05T06:14:02.226651+00:00",
+  "total": 1766,
   "categories_summary": {
-    "文明礼貌": 524,
+    "文明礼貌": 525,
     "综合": 399,
     "爱国": 230,
     "友善": 209,
@@ -25160,6 +25160,20 @@
       "source": "bilibili",
       "uploader": "飞碟说",
       "view_count": 54459
+    },
+    {
+      "id": "BV14ekaztEAx",
+      "title": "【卫星源码】2007年迎奥运讲文明树新风公益广告",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 120.0,
+      "url": "http://www.bilibili.com/video/av117731579923340",
+      "play_url": "http://www.bilibili.com/video/av117731579923340",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "岁月炒冷饭",
+      "view_count": 51
     }
   ]
 }
