@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T05:58:34.334251+00:00",
-  "total": 1766,
+  "generated_at": "2026-12-06T15:22:37.955419+00:00",
+  "total": 1769,
   "categories_summary": {
-    "文明礼貌": 525,
+    "文明礼貌": 526,
     "综合": 399,
-    "爱国": 230,
+    "爱国": 231,
     "友善": 209,
     "诚信": 187,
     "环保": 177,
-    "节约": 154,
+    "节约": 155,
     "孝道": 140,
     "交通安全": 96,
     "助人为乐": 62,
@@ -25174,6 +25174,48 @@
       "source": "bilibili",
       "uploader": "岁月炒冷饭",
       "view_count": 51
+    },
+    {
+      "id": "BV1t64y1D7Um",
+      "title": "【公益广告】   厉行节约，反对浪费",
+      "categories": [
+        "节约"
+      ],
+      "duration": 59.284,
+      "url": "http://www.bilibili.com/video/av757193923",
+      "play_url": "http://www.bilibili.com/video/av757193923",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "刘杰然然然",
+      "view_count": 31311
+    },
+    {
+      "id": "BV191CuzyEfX",
+      "title": "国人自己的文明战争游戏！指挥解放军解放全中国！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 21.315,
+      "url": "http://www.bilibili.com/video/av117738156591838",
+      "play_url": "http://www.bilibili.com/video/av117738156591838",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "朋克玩游戏",
+      "view_count": 298
+    },
+    {
+      "id": "BV1feCTz5EUY",
+      "title": "央视感动中国香港专场第一致敬给了他，面对极端分子无惧，头带鲜血为儿女上了一场爱国课！",
+      "categories": [
+        "爱国"
+      ],
+      "duration": 288.266,
+      "url": "http://www.bilibili.com/video/av117737250627377",
+      "play_url": "http://www.bilibili.com/video/av117737250627377",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "辣椒炒肉火火火",
+      "view_count": 1323
     }
   ]
 }
