@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T00:02:33.484958+00:00",
-  "total": 1772,
+  "generated_at": "2026-12-07T06:38:02.890393+00:00",
+  "total": 1773,
   "categories_summary": {
     "文明礼貌": 526,
     "综合": 399,
     "爱国": 232,
-    "友善": 210,
+    "友善": 211,
     "诚信": 188,
     "环保": 178,
     "节约": 155,
     "孝道": 140,
     "交通安全": 96,
-    "助人为乐": 63,
+    "助人为乐": 64,
     "禁烟": 18,
     "待分类": 3
   },
@@ -25260,6 +25260,21 @@
       "source": "bilibili",
       "uploader": "是热评呀",
       "view_count": 59669
+    },
+    {
+      "id": "BV1ks411Y7gh",
+      "title": "[经典公益广告] 友爱互助 用爱相处",
+      "categories": [
+        "友善",
+        "助人为乐"
+      ],
+      "duration": 30.185,
+      "url": "http://www.bilibili.com/video/av7403645",
+      "play_url": "http://www.bilibili.com/video/av7403645",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "蓝轩光的萤火虫",
+      "view_count": 5011
     }
   ]
 }
