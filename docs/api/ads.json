@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T15:22:37.955419+00:00",
-  "total": 1769,
+  "generated_at": "2026-12-07T00:02:33.484958+00:00",
+  "total": 1772,
   "categories_summary": {
     "文明礼貌": 526,
     "综合": 399,
-    "爱国": 231,
-    "友善": 209,
-    "诚信": 187,
-    "环保": 177,
+    "爱国": 232,
+    "友善": 210,
+    "诚信": 188,
+    "环保": 178,
     "节约": 155,
     "孝道": 140,
     "交通安全": 96,
-    "助人为乐": 62,
+    "助人为乐": 63,
     "禁烟": 18,
     "待分类": 3
   },
@@ -25216,6 +25216,50 @@
       "source": "bilibili",
       "uploader": "辣椒炒肉火火火",
       "view_count": 1323
+    },
+    {
+      "id": "BV18h411d7vJ",
+      "title": "【环保短片】央视公益广告《绿水青山》",
+      "categories": [
+        "环保"
+      ],
+      "duration": 166.975,
+      "url": "http://www.bilibili.com/video/av201713392",
+      "play_url": "http://www.bilibili.com/video/av201713392",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "山海talk",
+      "view_count": 8783
+    },
+    {
+      "id": "BV1xb411i7ZU",
+      "title": "央视社会主义核心价值观公益广告",
+      "categories": [
+        "友善",
+        "诚信",
+        "爱国"
+      ],
+      "duration": 30.07,
+      "url": "http://www.bilibili.com/video/av45859648",
+      "play_url": "http://www.bilibili.com/video/av45859648",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "雨除的memories",
+      "view_count": 42199
+    },
+    {
+      "id": "BV1Zt411v7BN",
+      "title": "[倒放]央视老公益广告  帮助别人快乐自己  我就是魔鬼了",
+      "categories": [
+        "助人为乐"
+      ],
+      "duration": 60.138,
+      "url": "http://www.bilibili.com/video/av38090652",
+      "play_url": "http://www.bilibili.com/video/av38090652",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "是热评呀",
+      "view_count": 59669
     }
   ]
 }
