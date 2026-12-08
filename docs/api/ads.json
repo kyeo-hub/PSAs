@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T06:38:02.890393+00:00",
-  "total": 1773,
+  "generated_at": "2026-12-08T01:23:39.497405+00:00",
+  "total": 1777,
   "categories_summary": {
-    "文明礼貌": 526,
+    "文明礼貌": 528,
     "综合": 399,
-    "爱国": 232,
-    "友善": 211,
-    "诚信": 188,
+    "爱国": 233,
+    "友善": 212,
+    "诚信": 189,
     "环保": 178,
-    "节约": 155,
+    "节约": 156,
     "孝道": 140,
     "交通安全": 96,
     "助人为乐": 64,
@@ -25275,6 +25275,64 @@
       "source": "bilibili",
       "uploader": "蓝轩光的萤火虫",
       "view_count": 5011
+    },
+    {
+      "id": "BV1RR4y1u75L",
+      "title": "社会主义核心价值观|平等|小组期末作业",
+      "categories": [
+        "诚信",
+        "爱国",
+        "友善"
+      ],
+      "duration": 257.365,
+      "url": "http://www.bilibili.com/video/av337998364",
+      "play_url": "http://www.bilibili.com/video/av337998364",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "今儿月光真挺好",
+      "view_count": 14526
+    },
+    {
+      "id": "BV1b1kQzQEdP",
+      "title": "【好评中国 | 器宇中华·天下文明】先导片",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 101.781,
+      "url": "http://www.bilibili.com/video/av117745085652379",
+      "play_url": "http://www.bilibili.com/video/av117745085652379",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "中国社会科学网",
+      "view_count": 164
+    },
+    {
+      "id": "BV1uykQzpEQF",
+      "title": "现在国漫的文明交流VS以前国漫文明交流",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 135.166,
+      "url": "http://www.bilibili.com/video/av117745102356963",
+      "play_url": "http://www.bilibili.com/video/av117745102356963",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "苦力源泉",
+      "view_count": 136
+    },
+    {
+      "id": "BV1SPtTehEG8",
+      "title": "《锄禾日当午》节约粮食歌曲LED背景视频",
+      "categories": [
+        "节约"
+      ],
+      "duration": 239.676,
+      "url": "http://www.bilibili.com/video/av113135226718206",
+      "play_url": "http://www.bilibili.com/video/av113135226718206",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "汉亚素材",
+      "view_count": 6718
     }
   ]
 }
