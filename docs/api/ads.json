@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:06:59.774679+00:00",
-  "total": 1779,
+  "generated_at": "2026-12-10T13:10:22.377748+00:00",
+  "total": 1781,
   "categories_summary": {
-    "文明礼貌": 529,
+    "文明礼貌": 531,
     "综合": 399,
     "爱国": 233,
     "友善": 212,
@@ -25361,6 +25361,34 @@
       "source": "bilibili",
       "uploader": "全然不信帕派瑞斯",
       "view_count": 39859
+    },
+    {
+      "id": "BV1wyCLz6EAa",
+      "title": "奥巴马称中国相信中华文明终将胜出 奥巴马承认中国是美国的竞争对手",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 41.285,
+      "url": "http://www.bilibili.com/video/av117759799203942",
+      "play_url": "http://www.bilibili.com/video/av117759799203942",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "RT今日俄罗斯",
+      "view_count": 60449
+    },
+    {
+      "id": "BV146CJzfEM6",
+      "title": "绷带文明7",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 246.201,
+      "url": "http://www.bilibili.com/video/av117761711867532",
+      "play_url": "http://www.bilibili.com/video/av117761711867532",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "方块赫-",
+      "view_count": 1387
     }
   ]
 }
