@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T09:00:01.176946+00:00",
-  "total": 1781,
+  "generated_at": "2026-12-12T05:15:57.027790+00:00",
+  "total": 1782,
   "categories_summary": {
-    "文明礼貌": 531,
+    "文明礼貌": 532,
     "综合": 399,
     "爱国": 233,
     "友善": 212,
@@ -25389,6 +25389,20 @@
       "source": "bilibili",
       "uploader": "方块赫-",
       "view_count": 1387
+    },
+    {
+      "id": "BV1is4y1s7Lj",
+      "title": "文明出行排队礼让高清公益广告10秒",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 10.053,
+      "url": "http://www.bilibili.com/video/av948514009",
+      "play_url": "http://www.bilibili.com/video/av948514009",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "后起之秀2004",
+      "view_count": 1813
     }
   ]
 }
