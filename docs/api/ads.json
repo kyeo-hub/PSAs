@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T05:15:57.027790+00:00",
-  "total": 1782,
+  "generated_at": "2026-12-12T21:42:45.039341+00:00",
+  "total": 1783,
   "categories_summary": {
     "文明礼貌": 532,
     "综合": 399,
     "爱国": 233,
-    "友善": 212,
+    "友善": 213,
     "诚信": 189,
     "环保": 178,
     "节约": 157,
@@ -25403,6 +25403,20 @@
       "source": "bilibili",
       "uploader": "后起之秀2004",
       "view_count": 1813
+    },
+    {
+      "id": "BV1mBkszrE2g",
+      "title": "《友善是爱的温度》公益广告",
+      "categories": [
+        "友善"
+      ],
+      "duration": 161.72,
+      "url": "http://www.bilibili.com/video/av117727536612447",
+      "play_url": "http://www.bilibili.com/video/av117727536612447",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "bili_59929414323",
+      "view_count": 501
     }
   ]
 }
