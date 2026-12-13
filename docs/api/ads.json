@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T21:42:45.039341+00:00",
-  "total": 1783,
+  "generated_at": "2026-12-13T11:51:25.255409+00:00",
+  "total": 1784,
   "categories_summary": {
     "文明礼貌": 532,
     "综合": 399,
@@ -9,7 +9,7 @@
     "友善": 213,
     "诚信": 189,
     "环保": 178,
-    "节约": 157,
+    "节约": 158,
     "孝道": 140,
     "交通安全": 96,
     "助人为乐": 64,
@@ -25417,6 +25417,20 @@
       "source": "bilibili",
       "uploader": "bili_59929414323",
       "view_count": 501
+    },
+    {
+      "id": "BV1X2YD6UEzg",
+      "title": "《小小一粒米》珍惜每粒粮食，践行光盘美德，幼儿舞蹈传递节约好风尚。# 幼儿舞蹈 #节约粮食主题 #光盘行动 #幼儿园文艺表演 #珍惜粮食教育",
+      "categories": [
+        "节约"
+      ],
+      "duration": 103.282,
+      "url": "http://www.bilibili.com/video/av117256835046337",
+      "play_url": "http://www.bilibili.com/video/av117256835046337",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "bili_3706939567507458",
+      "view_count": 337
     }
   ]
 }
