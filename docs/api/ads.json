@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T11:51:25.255409+00:00",
-  "total": 1784,
+  "generated_at": "2026-12-14T03:24:37.504604+00:00",
+  "total": 1785,
   "categories_summary": {
-    "文明礼貌": 532,
+    "文明礼貌": 533,
     "综合": 399,
     "爱国": 233,
     "友善": 213,
@@ -25431,6 +25431,20 @@
       "source": "bilibili",
       "uploader": "bili_3706939567507458",
       "view_count": 337
+    },
+    {
+      "id": "BV16fCyzXE9F",
+      "title": "邵阳“挑断手筋违法”“全国文明城市”标语同窗图片系AI生成",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 76.138,
+      "url": "http://www.bilibili.com/video/av117777767667959",
+      "play_url": "http://www.bilibili.com/video/av117777767667959",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "2508-竹节草",
+      "view_count": 54150
     }
   ]
 }
