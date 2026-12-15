@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T03:24:37.504604+00:00",
-  "total": 1785,
+  "generated_at": "2026-12-15T00:41:06.378912+00:00",
+  "total": 1786,
   "categories_summary": {
     "文明礼貌": 533,
     "综合": 399,
     "爱国": 233,
     "友善": 213,
-    "诚信": 189,
+    "诚信": 190,
     "环保": 178,
     "节约": 158,
     "孝道": 140,
@@ -25445,6 +25445,20 @@
       "source": "bilibili",
       "uploader": "2508-竹节草",
       "view_count": 54150
+    },
+    {
+      "id": "BV1AYqhBQEAH",
+      "title": "【架空】自制公益广告（115）——央视公益广告˙中华智慧，诚信为贵（自制版，CCTV-6电影频道版本）",
+      "categories": [
+        "诚信"
+      ],
+      "duration": 30.092,
+      "url": "http://www.bilibili.com/video/av115728229337828",
+      "play_url": "http://www.bilibili.com/video/av115728229337828",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "QvQ在小雪自媒-Offical",
+      "view_count": 771
     }
   ]
 }
