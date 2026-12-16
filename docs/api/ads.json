@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T16:48:15.290480+00:00",
-  "total": 1788,
+  "generated_at": "2026-12-16T23:52:48.654580+00:00",
+  "total": 1791,
   "categories_summary": {
-    "文明礼貌": 535,
+    "文明礼貌": 536,
     "综合": 399,
-    "爱国": 233,
+    "爱国": 234,
     "友善": 213,
     "诚信": 190,
-    "环保": 178,
+    "环保": 179,
     "节约": 158,
     "孝道": 140,
     "交通安全": 96,
@@ -25487,6 +25487,48 @@
       "source": "bilibili",
       "uploader": "迷糊水精灵",
       "view_count": 499
+    },
+    {
+      "id": "BV1j8mDzrEnx",
+      "title": "〔广播电视〕CCTV14《智力快车》开始前文明小贴士+频道ID+公益广告+节目预告（2017.01.17）",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 121.3,
+      "url": "http://www.bilibili.com/video/av117796088316106",
+      "play_url": "http://www.bilibili.com/video/av117796088316106",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "bili_1832195833",
+      "view_count": 69
+    },
+    {
+      "id": "BV1NtzYY3Ecz",
+      "title": "思政课作业《奋斗即爱国》爱国小短片",
+      "categories": [
+        "爱国"
+      ],
+      "duration": 247.616,
+      "url": "http://www.bilibili.com/video/av113561116346663",
+      "play_url": "http://www.bilibili.com/video/av113561116346663",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "怀念发电的日光灯",
+      "view_count": 890
+    },
+    {
+      "id": "BV1T741127jD",
+      "title": "【放送文化】央视公益广告-《低碳生活 请选择绿色出行》",
+      "categories": [
+        "环保"
+      ],
+      "duration": 30.124,
+      "url": "http://www.bilibili.com/video/av98870078",
+      "play_url": "http://www.bilibili.com/video/av98870078",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "secamcom",
+      "view_count": 33980
     }
   ]
 }
