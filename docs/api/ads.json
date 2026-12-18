@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T04:06:56.901670+00:00",
-  "total": 1791,
+  "generated_at": "2026-12-18T12:06:53.031719+00:00",
+  "total": 1793,
   "categories_summary": {
-    "文明礼貌": 536,
+    "文明礼貌": 538,
     "综合": 399,
     "爱国": 234,
     "友善": 213,
@@ -25529,6 +25529,34 @@
       "source": "bilibili",
       "uploader": "secamcom",
       "view_count": 33980
+    },
+    {
+      "id": "BV1GEmSzcEX8",
+      "title": "如果中国率先成为一级文明，会怎样？",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 165.8,
+      "url": "http://www.bilibili.com/video/av117796541370872",
+      "play_url": "http://www.bilibili.com/video/av117796541370872",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "ovo的推演",
+      "view_count": 231634
+    },
+    {
+      "id": "BV1Lymoz4Esr",
+      "title": "公益广告文明中国人-电影院篇",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 19.999,
+      "url": "http://www.bilibili.com/video/av117800316372623",
+      "play_url": "http://www.bilibili.com/video/av117800316372623",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "大张家小的百惠",
+      "view_count": 39
     }
   ]
 }
