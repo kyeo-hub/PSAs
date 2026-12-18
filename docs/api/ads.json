@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T12:06:53.031719+00:00",
-  "total": 1793,
+  "generated_at": "2026-12-18T17:43:52.768484+00:00",
+  "total": 1794,
   "categories_summary": {
-    "文明礼貌": 538,
+    "文明礼貌": 539,
     "综合": 399,
     "爱国": 234,
     "友善": 213,
     "诚信": 190,
-    "环保": 179,
+    "环保": 180,
     "节约": 158,
     "孝道": 140,
     "交通安全": 96,
@@ -25557,6 +25557,21 @@
       "source": "bilibili",
       "uploader": "大张家小的百惠",
       "view_count": 39
+    },
+    {
+      "id": "BV1HjUazaEYG",
+      "title": "如果三体文明入侵地球，中国却已是七级文明？｜请礼让行星",
+      "categories": [
+        "文明礼貌",
+        "环保"
+      ],
+      "duration": 165.781,
+      "url": "http://www.bilibili.com/video/av117806221824227",
+      "play_url": "http://www.bilibili.com/video/av117806221824227",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "ovo的推演",
+      "view_count": 10858
     }
   ]
 }
