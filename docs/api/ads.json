@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T21:41:39.004505+00:00",
-  "total": 1794,
+  "generated_at": "2026-12-19T04:01:53.386000+00:00",
+  "total": 1795,
   "categories_summary": {
     "文明礼貌": 539,
     "综合": 399,
@@ -9,7 +9,7 @@
     "友善": 213,
     "诚信": 190,
     "环保": 180,
-    "节约": 158,
+    "节约": 159,
     "孝道": 140,
     "交通安全": 96,
     "助人为乐": 64,
@@ -25572,6 +25572,20 @@
       "source": "bilibili",
       "uploader": "ovo的推演",
       "view_count": 10858
+    },
+    {
+      "id": "BV12b4JzEEKj",
+      "title": "2025年粮食日节约粮食PPT课件",
+      "categories": [
+        "节约"
+      ],
+      "duration": 120.188,
+      "url": "http://www.bilibili.com/video/av115349232033643",
+      "play_url": "http://www.bilibili.com/video/av115349232033643",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "可编辑ppt课件",
+      "view_count": 1819
     }
   ]
 }
