@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T04:01:53.386000+00:00",
-  "total": 1795,
+  "generated_at": "2026-12-19T11:37:01.914458+00:00",
+  "total": 1796,
   "categories_summary": {
     "文明礼貌": 539,
     "综合": 399,
@@ -10,7 +10,7 @@
     "诚信": 190,
     "环保": 180,
     "节约": 159,
-    "孝道": 140,
+    "孝道": 141,
     "交通安全": 96,
     "助人为乐": 64,
     "禁烟": 18,
@@ -25586,6 +25586,20 @@
       "source": "bilibili",
       "uploader": "可编辑ppt课件",
       "view_count": 1819
+    },
+    {
+      "id": "BV1x3mDz9Eqe",
+      "title": "2016年1月央视主题公益广告-守护父母 请不要让爱延期",
+      "categories": [
+        "孝道"
+      ],
+      "duration": 44.666,
+      "url": "http://www.bilibili.com/video/av117796021213286",
+      "play_url": "http://www.bilibili.com/video/av117796021213286",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "Demo-Astar",
+      "view_count": 1307
     }
   ]
 }
