@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T16:38:40.619161+00:00",
-  "total": 1796,
+  "generated_at": "2026-12-19T21:00:36.959159+00:00",
+  "total": 1799,
   "categories_summary": {
-    "文明礼貌": 539,
+    "文明礼貌": 542,
     "综合": 399,
     "爱国": 234,
     "友善": 213,
@@ -25600,6 +25600,48 @@
       "source": "bilibili",
       "uploader": "Demo-Astar",
       "view_count": 1307
+    },
+    {
+      "id": "BV1HUUzzXErN",
+      "title": "【文明聊天吧】最新视频来袭，快来看看吧！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 195.929,
+      "url": "http://www.bilibili.com/video/av117810130852266",
+      "play_url": "http://www.bilibili.com/video/av117810130852266",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "文明聊天吧",
+      "view_count": 169
+    },
+    {
+      "id": "BV1vJUzzkEhH",
+      "title": "文明",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 32.375,
+      "url": "http://www.bilibili.com/video/av117810181178906",
+      "play_url": "http://www.bilibili.com/video/av117810181178906",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "孔丘曰善",
+      "view_count": 3108
+    },
+    {
+      "id": "BV1pwUjzdEfM",
+      "title": "野蛮其体魄 文明其精神 街头送《教员选集》第二十七期 2026年11月28日3周末线下公益 #公益 #正能量",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 73.421,
+      "url": "http://www.bilibili.com/video/av117812194443649",
+      "play_url": "http://www.bilibili.com/video/av117812194443649",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "串爆的系统学习",
+      "view_count": 16
     }
   ]
 }
