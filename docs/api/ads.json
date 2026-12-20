@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T03:50:39.462043+00:00",
-  "total": 1801,
+  "generated_at": "2026-12-20T11:46:11.677612+00:00",
+  "total": 1802,
   "categories_summary": {
     "文明礼貌": 543,
     "综合": 399,
-    "爱国": 234,
-    "友善": 213,
+    "爱国": 235,
+    "友善": 214,
     "诚信": 190,
     "环保": 181,
     "节约": 159,
@@ -25671,6 +25671,21 @@
       "source": "bilibili",
       "uploader": "90后王振鑫",
       "view_count": 55
+    },
+    {
+      "id": "BV14t411k7P2",
+      "title": "【中国大陆广告】不同的民族同一颗中国心2011公益广告",
+      "categories": [
+        "友善",
+        "爱国"
+      ],
+      "duration": 31.563,
+      "url": "http://www.bilibili.com/video/av38833166",
+      "play_url": "http://www.bilibili.com/video/av38833166",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "账号已注销",
+      "view_count": 9161
     }
   ]
 }
