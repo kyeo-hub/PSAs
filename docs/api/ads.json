@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T21:00:36.959159+00:00",
-  "total": 1799,
+  "generated_at": "2026-12-20T03:50:39.462043+00:00",
+  "total": 1801,
   "categories_summary": {
-    "文明礼貌": 542,
+    "文明礼貌": 543,
     "综合": 399,
     "爱国": 234,
     "友善": 213,
     "诚信": 190,
-    "环保": 180,
+    "环保": 181,
     "节约": 159,
     "孝道": 141,
-    "交通安全": 96,
+    "交通安全": 97,
     "助人为乐": 64,
     "禁烟": 18,
     "待分类": 3
@@ -25642,6 +25642,35 @@
       "source": "bilibili",
       "uploader": "串爆的系统学习",
       "view_count": 16
+    },
+    {
+      "id": "BV1rE411K7kZ",
+      "title": "公益广告 同种一棵绿树 共建生态中国 60s",
+      "categories": [
+        "环保"
+      ],
+      "duration": 59.877,
+      "url": "http://www.bilibili.com/video/av95384809",
+      "play_url": "http://www.bilibili.com/video/av95384809",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "相约新世界",
+      "view_count": 9007
+    },
+    {
+      "id": "BV13eUnznEau",
+      "title": "遵守社会公德 维护交通秩序公益广告 2007年",
+      "categories": [
+        "交通安全",
+        "文明礼貌"
+      ],
+      "duration": 30.071,
+      "url": "http://www.bilibili.com/video/av117815331784144",
+      "play_url": "http://www.bilibili.com/video/av117815331784144",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "90后王振鑫",
+      "view_count": 55
     }
   ]
 }
