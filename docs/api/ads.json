@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T21:11:16.489479+00:00",
-  "total": 1802,
+  "generated_at": "2026-12-21T04:06:31.484241+00:00",
+  "total": 1803,
   "categories_summary": {
-    "文明礼貌": 543,
+    "文明礼貌": 544,
     "综合": 399,
     "爱国": 235,
     "友善": 214,
@@ -25686,6 +25686,20 @@
       "source": "bilibili",
       "uploader": "账号已注销",
       "view_count": 9161
+    },
+    {
+      "id": "BV1fPUdzoEx6",
+      "title": "【文明聊天吧】新作上线，快来看看！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 135.333,
+      "url": "http://www.bilibili.com/video/av117821589688566",
+      "play_url": "http://www.bilibili.com/video/av117821589688566",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "文明聊天吧",
+      "view_count": 90
     }
   ]
 }
