@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T04:06:31.484241+00:00",
-  "total": 1803,
+  "generated_at": "2026-12-21T14:21:47.436122+00:00",
+  "total": 1804,
   "categories_summary": {
     "文明礼貌": 544,
     "综合": 399,
@@ -9,7 +9,7 @@
     "友善": 214,
     "诚信": 190,
     "环保": 181,
-    "节约": 159,
+    "节约": 160,
     "孝道": 141,
     "交通安全": 97,
     "助人为乐": 64,
@@ -25700,6 +25700,20 @@
       "source": "bilibili",
       "uploader": "文明聊天吧",
       "view_count": 90
+    },
+    {
+      "id": "BV1ZhxZ6tEvW",
+      "title": "16款《节约粮食手抄报》彩图+深浅线稿",
+      "categories": [
+        "节约"
+      ],
+      "duration": 19.933,
+      "url": "http://www.bilibili.com/video/av117561576527960",
+      "play_url": "http://www.bilibili.com/video/av117561576527960",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "艺趣优质美术课件库",
+      "view_count": 442
     }
   ]
 }
