@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T13:37:42.424336+00:00",
-  "total": 1806,
+  "generated_at": "2026-12-22T22:50:39.974722+00:00",
+  "total": 1808,
   "categories_summary": {
-    "文明礼貌": 546,
+    "文明礼貌": 547,
     "综合": 399,
     "爱国": 235,
-    "友善": 214,
+    "友善": 215,
     "诚信": 190,
     "环保": 181,
     "节约": 160,
-    "孝道": 141,
+    "孝道": 142,
     "交通安全": 97,
     "助人为乐": 64,
     "禁烟": 18,
@@ -25742,6 +25742,35 @@
       "source": "bilibili",
       "uploader": "请叫我朱成功或郑森",
       "view_count": 1062
+    },
+    {
+      "id": "BV1Ue411V7gD",
+      "title": "CCTV公益广告《文明餐桌，从我做起，不剩饭，不剩菜》",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 34.852,
+      "url": "http://www.bilibili.com/video/av261801202",
+      "play_url": "http://www.bilibili.com/video/av261801202",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "刘铎圳",
+      "view_count": 30948
+    },
+    {
+      "id": "BV1ib411E7sC",
+      "title": "【公益广告】父亲藏饺子给儿子 令人泪奔",
+      "categories": [
+        "孝道",
+        "友善"
+      ],
+      "duration": 88.863,
+      "url": "http://www.bilibili.com/video/av46736333",
+      "play_url": "http://www.bilibili.com/video/av46736333",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "萌妹英梨梨",
+      "view_count": 425945
     }
   ]
 }
