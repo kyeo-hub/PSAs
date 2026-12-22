@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T00:11:05.387111+00:00",
-  "total": 1804,
+  "generated_at": "2026-12-22T13:37:42.424336+00:00",
+  "total": 1806,
   "categories_summary": {
-    "文明礼貌": 544,
+    "文明礼貌": 546,
     "综合": 399,
     "爱国": 235,
     "友善": 214,
@@ -25714,6 +25714,34 @@
       "source": "bilibili",
       "uploader": "艺趣优质美术课件库",
       "view_count": 442
+    },
+    {
+      "id": "BV1QQUkz7EDU",
+      "title": "请同志们文明出行，遵守旅游规定",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 26.772,
+      "url": "http://www.bilibili.com/video/av117829273653154",
+      "play_url": "http://www.bilibili.com/video/av117829273653154",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "_赤旗_",
+      "view_count": 1762
+    },
+    {
+      "id": "BV1SrSKzGEQh",
+      "title": "被打断代的華夏文明3",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 256.928,
+      "url": "http://www.bilibili.com/video/av117827512048009",
+      "play_url": "http://www.bilibili.com/video/av117827512048009",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "请叫我朱成功或郑森",
+      "view_count": 1062
     }
   ]
 }
