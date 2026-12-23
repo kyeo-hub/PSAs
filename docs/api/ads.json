@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T22:50:39.974722+00:00",
-  "total": 1808,
+  "generated_at": "2026-12-23T04:57:29.462536+00:00",
+  "total": 1809,
   "categories_summary": {
     "文明礼貌": 547,
     "综合": 399,
     "爱国": 235,
     "友善": 215,
-    "诚信": 190,
+    "诚信": 191,
     "环保": 181,
     "节约": 160,
     "孝道": 142,
@@ -25771,6 +25771,20 @@
       "source": "bilibili",
       "uploader": "萌妹英梨梨",
       "view_count": 425945
+    },
+    {
+      "id": "BV1JX4y117xc",
+      "title": "20年前央视公益广告之《信任是一种美德》",
+      "categories": [
+        "诚信"
+      ],
+      "duration": 25.087,
+      "url": "http://www.bilibili.com/video/av356128540",
+      "play_url": "http://www.bilibili.com/video/av356128540",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "时光大舞台",
+      "view_count": 5647
     }
   ]
 }
