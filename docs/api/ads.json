@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T05:02:15.359213+00:00",
-  "total": 1810,
+  "generated_at": "2026-12-24T13:22:25.477461+00:00",
+  "total": 1811,
   "categories_summary": {
     "文明礼貌": 548,
     "综合": 399,
@@ -12,7 +12,7 @@
     "节约": 160,
     "孝道": 142,
     "交通安全": 97,
-    "助人为乐": 64,
+    "助人为乐": 65,
     "禁烟": 18,
     "待分类": 3
   },
@@ -25799,6 +25799,20 @@
       "source": "bilibili",
       "uploader": "巴结路之向后清",
       "view_count": 292
+    },
+    {
+      "id": "BV1w8SWzyEnm",
+      "title": "青年守护长城公益行动启动招募 邀你一起给长城“拜早年”",
+      "categories": [
+        "助人为乐"
+      ],
+      "duration": 23.8,
+      "url": "http://www.bilibili.com/video/av117839759478845",
+      "play_url": "http://www.bilibili.com/video/av117839759478845",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "中国青年网",
+      "view_count": 1113
     }
   ]
 }
