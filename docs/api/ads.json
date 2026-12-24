@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T22:41:55.095432+00:00",
-  "total": 1809,
+  "generated_at": "2026-12-24T05:02:15.359213+00:00",
+  "total": 1810,
   "categories_summary": {
-    "文明礼貌": 547,
+    "文明礼貌": 548,
     "综合": 399,
     "爱国": 235,
     "友善": 215,
@@ -25785,6 +25785,20 @@
       "source": "bilibili",
       "uploader": "时光大舞台",
       "view_count": 5647
+    },
+    {
+      "id": "BV1c9UXzoEuu",
+      "title": "文明一刻",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 12.0,
+      "url": "http://www.bilibili.com/video/av117835900651124",
+      "play_url": "http://www.bilibili.com/video/av117835900651124",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "巴结路之向后清",
+      "view_count": 292
     }
   ]
 }
