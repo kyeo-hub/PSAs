@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T13:22:25.477461+00:00",
-  "total": 1811,
+  "generated_at": "2026-12-24T22:37:15.813756+00:00",
+  "total": 1812,
   "categories_summary": {
-    "文明礼貌": 548,
+    "文明礼貌": 549,
     "综合": 399,
     "爱国": 235,
     "友善": 215,
@@ -25813,6 +25813,20 @@
       "source": "bilibili",
       "uploader": "中国青年网",
       "view_count": 1113
+    },
+    {
+      "id": "BV12sStzYEew",
+      "title": "村里给五保户的兜底，这才叫真文明！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 88.885,
+      "url": "http://www.bilibili.com/video/av117841755899627",
+      "play_url": "http://www.bilibili.com/video/av117841755899627",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "漫游星际v",
+      "view_count": 142
     }
   ]
 }
