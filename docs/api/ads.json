@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T13:11:13.221435+00:00",
-  "total": 1815,
+  "generated_at": "2026-12-25T22:35:11.894277+00:00",
+  "total": 1816,
   "categories_summary": {
-    "文明礼貌": 552,
+    "文明礼貌": 553,
     "综合": 399,
     "爱国": 235,
     "友善": 215,
@@ -25869,6 +25869,20 @@
       "source": "bilibili",
       "uploader": "李勇油菜花",
       "view_count": 962
+    },
+    {
+      "id": "BV1n2SuzqESX",
+      "title": "瓷脉绵延千载，文明对话五洲 —— 纪录片《中国瓷・世界行》全新上线 今晚 21:20　江西卫视 4K 超高清　诚意献映",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 197.183,
+      "url": "http://www.bilibili.com/video/av117846688601640",
+      "play_url": "http://www.bilibili.com/video/av117846688601640",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "江西卫视",
+      "view_count": 128
     }
   ]
 }
