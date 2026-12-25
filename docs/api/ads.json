@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T04:49:29.854523+00:00",
-  "total": 1812,
+  "generated_at": "2026-12-25T13:11:13.221435+00:00",
+  "total": 1815,
   "categories_summary": {
-    "文明礼貌": 549,
+    "文明礼貌": 552,
     "综合": 399,
     "爱国": 235,
     "友善": 215,
@@ -25827,6 +25827,48 @@
       "source": "bilibili",
       "uploader": "漫游星际v",
       "view_count": 142
+    },
+    {
+      "id": "BV1uJSxzFEWA",
+      "title": "在Suk的带领下ss也要讲文明树新风，不愧是顶级带枪指挥",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 41.7,
+      "url": "http://www.bilibili.com/video/av117840782889366",
+      "play_url": "http://www.bilibili.com/video/av117840782889366",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "poggio小熊",
+      "view_count": 7825
+    },
+    {
+      "id": "BV1xJ41127w7",
+      "title": "迎奥运讲文明树新风公益广告明星篇",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 120.727,
+      "url": "http://www.bilibili.com/video/av76513178",
+      "play_url": "http://www.bilibili.com/video/av76513178",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "小老鼠-舒克",
+      "view_count": 13565
+    },
+    {
+      "id": "BV1WvSTzKEAJ",
+      "title": "我们的文化什么时候变得这么脆弱了？脆弱到一个节日、一棵圣诞树、一句圣诞快乐，就能把五千年的文明给冲垮了？",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 199.134,
+      "url": "http://www.bilibili.com/video/av117845916647606",
+      "play_url": "http://www.bilibili.com/video/av117845916647606",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "李勇油菜花",
+      "view_count": 962
     }
   ]
 }
