@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T04:47:46.864580+00:00",
-  "total": 1818,
+  "generated_at": "2026-12-26T12:33:28.016478+00:00",
+  "total": 1820,
   "categories_summary": {
-    "文明礼貌": 553,
+    "文明礼貌": 554,
     "综合": 399,
     "爱国": 236,
-    "友善": 216,
+    "友善": 217,
     "诚信": 192,
     "环保": 181,
     "节约": 160,
@@ -25912,6 +25912,34 @@
       "source": "bilibili",
       "uploader": "井哥的放送迷",
       "view_count": 15
+    },
+    {
+      "id": "BV1wbS5zWEhN",
+      "title": "什么是文明？什么是文化？我觉得不要再讨论了！敢生，敢病，敢老，敢结婚！这四个问题才是国泰民安！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 247.64,
+      "url": "http://www.bilibili.com/video/av117850312280298",
+      "play_url": "http://www.bilibili.com/video/av117850312280298",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "李勇油菜花",
+      "view_count": 223
+    },
+    {
+      "id": "BV1DiSLzqEUs",
+      "title": "受邀参加在杭州举办的第十届公益事业大典，届时将演唱关爱留守儿童的原创新歌《微光中守护你》。",
+      "categories": [
+        "友善"
+      ],
+      "duration": 15.333,
+      "url": "http://www.bilibili.com/video/av117851721636361",
+      "play_url": "http://www.bilibili.com/video/av117851721636361",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "CJ-周密",
+      "view_count": 981
     }
   ]
 }
