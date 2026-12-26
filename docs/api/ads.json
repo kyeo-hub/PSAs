@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T22:35:11.894277+00:00",
-  "total": 1816,
+  "generated_at": "2026-12-26T04:47:46.864580+00:00",
+  "total": 1818,
   "categories_summary": {
     "文明礼貌": 553,
     "综合": 399,
-    "爱国": 235,
-    "友善": 215,
-    "诚信": 191,
+    "爱国": 236,
+    "友善": 216,
+    "诚信": 192,
     "环保": 181,
     "节约": 160,
     "孝道": 142,
@@ -25883,6 +25883,35 @@
       "source": "bilibili",
       "uploader": "江西卫视",
       "view_count": 128
+    },
+    {
+      "id": "BV13DmozHE1Y",
+      "title": "央视公益广告中国梦-蓝图篇",
+      "categories": [
+        "爱国"
+      ],
+      "duration": 60.461,
+      "url": "http://www.bilibili.com/video/av117800249067783",
+      "play_url": "http://www.bilibili.com/video/av117800249067783",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "大张家小的百惠",
+      "view_count": 295
+    },
+    {
+      "id": "BV13JSTz7E4B",
+      "title": "河南卫视公益广告：建设诚信体系 构建和谐社会",
+      "categories": [
+        "友善",
+        "诚信"
+      ],
+      "duration": 37.737,
+      "url": "http://www.bilibili.com/video/av117846151660310",
+      "play_url": "http://www.bilibili.com/video/av117846151660310",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "井哥的放送迷",
+      "view_count": 15
     }
   ]
 }
