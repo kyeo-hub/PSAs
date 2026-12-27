@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T04:32:27.095603+00:00",
-  "total": 1821,
+  "generated_at": "2026-12-27T12:48:26.333824+00:00",
+  "total": 1822,
   "categories_summary": {
-    "文明礼貌": 555,
+    "文明礼貌": 556,
     "综合": 399,
     "爱国": 236,
     "友善": 217,
@@ -25954,6 +25954,20 @@
       "source": "bilibili",
       "uploader": "串爆的系统学习",
       "view_count": 14
+    },
+    {
+      "id": "BV1cx411H7vL",
+      "title": "文明城市  共建共享公益广告宣传短片（好人倡导市民文明公约）",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 130.31,
+      "url": "http://www.bilibili.com/video/av13292900",
+      "play_url": "http://www.bilibili.com/video/av13292900",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "孙逸豪视频空间",
+      "view_count": 2368
     }
   ]
 }
