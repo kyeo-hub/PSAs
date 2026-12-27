@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T12:33:28.016478+00:00",
-  "total": 1820,
+  "generated_at": "2026-12-27T04:32:27.095603+00:00",
+  "total": 1821,
   "categories_summary": {
-    "文明礼貌": 554,
+    "文明礼貌": 555,
     "综合": 399,
     "爱国": 236,
     "友善": 217,
@@ -25940,6 +25940,20 @@
       "source": "bilibili",
       "uploader": "CJ-周密",
       "view_count": 981
+    },
+    {
+      "id": "BV1jMSEzsEja",
+      "title": "野蛮其体魄 文明其精神 街头送《教员选集》第二十八期 2026年11月28日4周末线下公益 #公益#正能量",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 78.878,
+      "url": "http://www.bilibili.com/video/av117852208302244",
+      "play_url": "http://www.bilibili.com/video/av117852208302244",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "串爆的系统学习",
+      "view_count": 14
     }
   ]
 }
