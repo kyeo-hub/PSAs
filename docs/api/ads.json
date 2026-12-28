@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T04:58:15.889042+00:00",
-  "total": 1823,
+  "generated_at": "2026-12-28T15:44:37.668809+00:00",
+  "total": 1824,
   "categories_summary": {
     "文明礼貌": 557,
     "综合": 399,
@@ -9,7 +9,7 @@
     "友善": 217,
     "诚信": 192,
     "环保": 181,
-    "节约": 160,
+    "节约": 161,
     "孝道": 142,
     "交通安全": 97,
     "助人为乐": 65,
@@ -25982,6 +25982,20 @@
       "source": "bilibili",
       "uploader": "账号已注销",
       "view_count": 245
+    },
+    {
+      "id": "BV1oA411C7AW",
+      "title": "【CCTV公益传播】节约粮食主题公益广告《珍惜粮食 中华美德》",
+      "categories": [
+        "节约"
+      ],
+      "duration": 45.278,
+      "url": "http://www.bilibili.com/video/av310162074",
+      "play_url": "http://www.bilibili.com/video/av310162074",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "星戏会眼",
+      "view_count": 5686
     }
   ]
 }
