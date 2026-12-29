@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T01:37:48.182225+00:00",
-  "total": 1827,
+  "generated_at": "2026-12-29T14:41:00.935289+00:00",
+  "total": 1828,
   "categories_summary": {
     "文明礼貌": 557,
     "综合": 399,
     "爱国": 237,
     "友善": 217,
-    "诚信": 192,
+    "诚信": 193,
     "环保": 181,
     "节约": 162,
     "孝道": 142,
@@ -26038,6 +26038,20 @@
       "source": "bilibili",
       "uploader": "后起之秀2004",
       "view_count": 9870
+    },
+    {
+      "id": "BV1kb2NzDEEa",
+      "title": "送给央视的00后公益广告《签名》我们总教孩子要诚实，也要给孩子说真话的勇气。#ai创作热潮计划 #公益广告由00后的我来做 #updream",
+      "categories": [
+        "诚信"
+      ],
+      "duration": 60.604,
+      "url": "http://www.bilibili.com/video/av117867274049636",
+      "play_url": "http://www.bilibili.com/video/av117867274049636",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "十三来了-",
+      "view_count": 0
     }
   ]
 }
