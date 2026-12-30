@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T13:51:59.463499+00:00",
-  "total": 1830,
+  "generated_at": "2026-12-30T23:45:34.005564+00:00",
+  "total": 1831,
   "categories_summary": {
-    "文明礼貌": 558,
+    "文明礼貌": 559,
     "综合": 399,
     "爱国": 237,
     "友善": 217,
@@ -26080,6 +26080,20 @@
       "source": "bilibili",
       "uploader": "野生小希xx",
       "view_count": 2445
+    },
+    {
+      "id": "BV1kFkazDE1A",
+      "title": "欢迎来到速刷文明！",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 245.279,
+      "url": "http://www.bilibili.com/video/av117732284566236",
+      "play_url": "http://www.bilibili.com/video/av117732284566236",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "康小兵冲刺10w粉丝",
+      "view_count": 256750
     }
   ]
 }
