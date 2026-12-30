@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T23:13:31.912630+00:00",
-  "total": 1828,
+  "generated_at": "2026-12-30T05:08:46.382891+00:00",
+  "total": 1829,
   "categories_summary": {
     "文明礼貌": 557,
     "综合": 399,
@@ -9,7 +9,7 @@
     "友善": 217,
     "诚信": 193,
     "环保": 181,
-    "节约": 162,
+    "节约": 163,
     "孝道": 142,
     "交通安全": 97,
     "助人为乐": 65,
@@ -26052,6 +26052,20 @@
       "source": "bilibili",
       "uploader": "十三来了-",
       "view_count": 0
+    },
+    {
+      "id": "BV1rt4y1A7Xa",
+      "title": "勤俭节约中国风尚公益广告",
+      "categories": [
+        "节约"
+      ],
+      "duration": 45.068,
+      "url": "http://www.bilibili.com/video/av985753358",
+      "play_url": "http://www.bilibili.com/video/av985753358",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "账号已注销",
+      "view_count": 9772
     }
   ]
 }
