@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T05:08:46.382891+00:00",
-  "total": 1829,
+  "generated_at": "2026-12-30T13:51:59.463499+00:00",
+  "total": 1830,
   "categories_summary": {
-    "文明礼貌": 557,
+    "文明礼貌": 558,
     "综合": 399,
     "爱国": 237,
     "友善": 217,
@@ -26066,6 +26066,20 @@
       "source": "bilibili",
       "uploader": "账号已注销",
       "view_count": 9772
+    },
+    {
+      "id": "BV1P52yzvE7c",
+      "title": "重建文明之冰封的秘密1",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 77.866,
+      "url": "http://www.bilibili.com/video/av117874706483296",
+      "play_url": "http://www.bilibili.com/video/av117874706483296",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "野生小希xx",
+      "view_count": 2445
     }
   ]
 }
