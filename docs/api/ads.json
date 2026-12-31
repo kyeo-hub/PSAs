@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T05:11:41.134221+00:00",
-  "total": 1831,
+  "generated_at": "2026-12-31T14:01:34.767027+00:00",
+  "total": 1832,
   "categories_summary": {
     "文明礼貌": 559,
     "综合": 399,
     "爱国": 237,
-    "友善": 217,
+    "友善": 218,
     "诚信": 193,
     "环保": 181,
     "节约": 163,
@@ -26094,6 +26094,20 @@
       "source": "bilibili",
       "uploader": "康小兵冲刺10w粉丝",
       "view_count": 256750
+    },
+    {
+      "id": "BV14JyDYMEzE",
+      "title": "做好法律援助 构建和谐社会公益广告10秒",
+      "categories": [
+        "友善"
+      ],
+      "duration": 10.077,
+      "url": "http://www.bilibili.com/video/av113368497133309",
+      "play_url": "http://www.bilibili.com/video/av113368497133309",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "小鑫工作室_吉羊如意",
+      "view_count": 6110
     }
   ]
 }
