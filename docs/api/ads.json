@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T14:01:34.767027+00:00",
-  "total": 1832,
+  "generated_at": "2026-12-31T23:18:04.762211+00:00",
+  "total": 1835,
   "categories_summary": {
-    "文明礼貌": 559,
+    "文明礼貌": 561,
     "综合": 399,
-    "爱国": 237,
+    "爱国": 238,
     "友善": 218,
     "诚信": 193,
     "环保": 181,
@@ -26108,6 +26108,48 @@
       "source": "bilibili",
       "uploader": "小鑫工作室_吉羊如意",
       "view_count": 6110
+    },
+    {
+      "id": "BV1wDCkzHEiY",
+      "title": "我的世界掉落文明",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 261.224,
+      "url": "http://www.bilibili.com/video/av117777297967381",
+      "play_url": "http://www.bilibili.com/video/av117777297967381",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "我的世界皓羽",
+      "view_count": 60959
+    },
+    {
+      "id": "BV1Pn2xzmEEZ",
+      "title": "给央视做的00后公益广告《我的海景房》",
+      "categories": [
+        "文明礼貌"
+      ],
+      "duration": 45.266,
+      "url": "http://www.bilibili.com/video/av117879739516151",
+      "play_url": "http://www.bilibili.com/video/av117879739516151",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "一滴鹅-AI春晚",
+      "view_count": 829
+    },
+    {
+      "id": "BV1kv4y1276Y",
+      "title": "【1080P+60帧】2022版CCTV公益广告：民族要复兴，乡村必振兴",
+      "categories": [
+        "爱国"
+      ],
+      "duration": 74.233,
+      "url": "http://www.bilibili.com/video/av562999449",
+      "play_url": "http://www.bilibili.com/video/av562999449",
+      "thumbnail": "",
+      "source": "bilibili",
+      "uploader": "菲与霏",
+      "view_count": 8562
     }
   ]
 }
